@@ -1,0 +1,248 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+html,body{
+    scroll-behavior: smooth;
+     width: 100%;
+  min-height: 100%;
+  overflow-x: hidden; 
+}
+
+body {
+  font-family: 'Lato', sans-serif;
+  background-color: #ffffff;
+  color: #0A1F44;
+}
+section {
+  background: linear-gradient(rgba(10, 31, 68, 0.85), rgba(10, 31, 68, 0.85)),
+              url(./background-no.jpg) no-repeat center center/cover;
+  width: 100%;
+  height: 100vh;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+  color: white;
+  
+}
+
+section h1 {
+  font-size: 2.5rem;
+  font-family: 'Poppins', sans-serif;
+  margin-bottom: 20px;
+  text-shadow: 2px 2px 6px rgba(0,0,0,0.6);
+  padding-left: 230px;
+  padding-right: 250px;
+   opacity: 0;
+  animation: fadeIn 2s ease-in forwards;
+}
+
+
+
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+    transform: translateY(20px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+section span{
+         color: rgb(5, 5, 255);
+}
+section p {
+  font-size: 20px;
+  text-shadow: 1px 1px 4px rgba(0,0,0,0.5);
+  color: rgb(14, 14, 244);
+  text-transform: uppercase;
+  margin-bottom: 10px;
+  margin-top: 20px;
+}
+
+section button{
+         background-color: blue;
+         width: 250px;
+         height: 50px;
+         border: none;
+         border-radius: 5px;
+         margin-top: 30px;
+        
+  }
+  section button a{
+     color: white;
+     text-decoration: none;
+  }
+  section button:hover{
+    cursor: pointer;
+  }
+header{
+    position: fixed;
+    top: 0;
+     left: 0;
+    right: 0;
+     z-index: 1000;
+     background: #03132e;
+     color: white;
+     display: flex;
+     justify-content: space-between;
+     padding: 30px;
+     width: 100%;
+     
+}
+.name{
+    font-size: 30px;
+    margin-top: -10px;
+} 
+.name span{
+    color: rgb(32, 32, 157);
+}
+.menu{
+    display: flex;
+    gap: 20px;
+}
+.menu a{
+  color: white;
+  text-decoration: none;
+}
+.menu a:hover{
+    cursor: pointer;
+    color: blue;
+}
+.highlight{
+    background-color: #f9f9f9;;
+    text-align: center;
+    padding: 30px;
+}
+.grid{
+    display: flex;
+  flex-wrap: wrap;
+  gap: 100px;
+  justify-content: center;
+  
+}
+.box{
+    background-color: white;
+    padding: 30px;
+}
+.highlight h3{
+    font-size: 35px ;
+    margin-bottom: 30px;
+     font-family: 'Poppins', sans-serif;
+} 
+.quick {
+  padding: 60px 20px;
+  text-align: center;
+  background: #fff;
+}
+
+.quick h2 {
+  font-family: 'Poppins', sans-serif;
+  font-size: 2rem;
+  margin-bottom: 10px;
+  color: #0A1F44;
+}
+
+.quick p {
+  font-size: 1rem;
+  margin-bottom: 30px;
+  color: #555;
+}
+
+.contact-form {
+  max-width: 600px;
+  margin: 0 auto;
+}
+
+.form-group {
+  margin-bottom: 15px;
+}
+
+.contact-form input,.contact-form textarea {
+  width: 100%;
+  padding: 14px;
+  border: 1px solid #ddd;
+  border-radius: 8px;
+  font-family: 'Lato', sans-serif;
+  font-size: 1rem;
+}
+
+.contact-form input:focus,
+.contact-form textarea:focus {
+  border-color: #1DA1F2;
+  outline: none;
+  box-shadow: 0 0 5px rgba(29, 161, 242, 0.3);
+}
+
+.contact-form .contact-button {
+  width: 100%;
+  height: 50px;
+  border: none;
+  cursor: pointer;
+}
+
+
+.footer {
+  text-align: center;
+  padding: 20px;
+  background: #0A1F44;
+  color: white;
+  font-size: 12px;
+}
+.menu2{
+  
+  display: none;
+  cursor: pointer;
+
+  
+}
+.first{
+  width: 15px;
+  height: 2px;
+  background-color: white;
+ 
+
+}
+@media screen and (max-width: 693px){
+          section button{
+           width: 140px;
+          }
+          section{
+            height: 120vh;
+          }
+
+          .menu{
+                 display: none;
+          }
+          .menu2{
+            display: flex;
+            flex-direction: column;
+
+              gap: 5px;
+              
+          }
+}
+@media screen and (max-width: 539px){
+        .menu{
+          font-size: 12px;
+        }
+}
+@media screen and (max-width: 429px){
+         
+          .menu{
+            margin-right: 0;
+          }
+          
+}
+
+
+
+
+
+
+
+

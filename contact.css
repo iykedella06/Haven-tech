@@ -1,0 +1,128 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+html, body {
+  width: 100%;
+  min-height: 100%;
+  overflow-x: hidden; 
+}
+.menu a{ 
+    text-decoration: none;
+    color: white;
+}
+header{
+    position: fixed;
+    top: 0;
+     left: 0;
+    right: 0;
+     z-index: 1000;
+     background: #03132e;
+     color: white;
+     display: flex;
+     justify-content: space-between;
+     padding: 30px;
+}
+
+.name{
+    font-size: 30px;
+    margin-top: -10px;
+} 
+.name span{
+    color: rgb(32, 32, 157);
+}
+.menu{
+    display: flex;
+    gap: 20px;
+}
+
+.menu a:hover{
+    cursor: pointer;
+    color: blue;
+}
+.contact-hero {
+  background: linear-gradient(rgba(10,31,68,0.85), rgba(10,31,68,0.85)),url(./background-no.jpg);
+  color: white;
+  text-align: center;
+  padding: 100px 20px;
+  margin-top: 80px;
+  height: 70vh;
+  width: 100vw;
+   max-width:100% ;
+   min-width: 100%;
+}
+
+.contact-hero h1 {
+  font-family: 'Poppins', sans-serif;
+  font-size:40px;
+  margin-bottom: 10px;
+  padding-top: 80px;
+  text-shadow: 0 0 8px #00f;
+  opacity: 0;
+  animation: fadeIn 2s ease-in forwards;
+}
+
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+    transform: translateY(20px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+
+.contact-info {
+line-height: 70px;
+ text-align: center;
+  padding: 60px 20px;
+  background: #f9f9f9;
+}
+
+
+
+.map {
+  margin-top: 80px;
+
+}
+.map iframe{
+      height: 100vh;
+  width: 100%;
+}
+footer{
+  text-align: center;
+  padding-top: 30px;
+  padding-bottom: 30px;
+  background: yellow;
+}
+.menu2{
+  
+  display: none;
+  cursor: pointer;
+
+  
+}
+.first{
+  width: 15px;
+  height: 2px;
+  background-color: white;
+ 
+
+}
+@media screen and (max-width: 693px){
+     .menu{
+                 display: none;
+          }
+          .menu2{
+            display: flex;
+            flex-direction: column;
+
+              gap: 5px;
+              
+          }
+}
+

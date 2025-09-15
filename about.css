@@ -1,0 +1,175 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+html,body{
+    scroll-behavior: smooth;
+     width: 100%;
+  min-height: 100%;
+  overflow-x: hidden; 
+}
+
+body {
+  font-family: 'Lato', sans-serif;
+  background-color: #ffffff;
+  color: #0A1F44;
+}
+
+header{
+    position: fixed;
+    top: 0;
+     left: 0;
+    right: 0;
+     z-index: 1000;
+     background: #03132e;
+     color: white;
+     display: flex;
+     justify-content: space-between;
+     padding: 30px;
+     
+}
+
+.name{
+    font-size: 30px;
+    margin-top: -10px;
+} 
+.name span{
+    color: rgb(32, 32, 157);
+}
+.menu{
+    display: flex;
+    gap: 20px;
+}
+.menu a{
+  text-decoration: none;
+  color: white;
+}
+.menu a:hover{
+    cursor: pointer;
+    color: blue;
+}
+.about-hero {
+  background: linear-gradient(rgba(10,31,68,0.85), rgba(10,31,68,0.85)),
+              url('./background-no.jpg') no-repeat center center/cover;
+  color: white;
+  text-align: center;
+  padding: 100px 20px;
+  height: 60vh;
+  margin-top: 85px;
+}
+
+.about-hero h1 {
+  font-family: 'Poppins', sans-serif;
+  font-size: 2.5rem;
+  margin-bottom: 10px;
+}
+
+.about-hero p {
+  font-family: 'Lato', sans-serif;
+  font-size: 1.2rem;
+}
+
+
+.about-content {
+  display: flex;
+  justify-content: center;
+  gap: 40px;
+  padding: 60px 20px;
+  flex-wrap: wrap;
+  background: #f9f9f9;
+}
+
+.about-box {
+  background: white;
+  padding: 30px;
+  border-radius: 8px;
+  width: 300px;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+  text-align: center;
+}
+
+
+.values {
+  text-align: center;
+  padding: 60px 20px;
+}
+
+.values h2 {
+  margin-bottom: 20px;
+  font-family: 'Poppins', sans-serif;
+}
+
+
+.values p {
+  font-size:20px;
+  margin: 10px 0;
+}
+
+
+.team {
+  background: #f9f9f9;
+  padding: 60px 20px;
+  text-align: center;
+}
+
+.team h2 {
+  margin-bottom: 40px;
+  font-family: 'Poppins', sans-serif;
+}
+
+.team-grid {
+  display: flex;
+  gap: 30px;
+  
+  justify-content: center;
+}
+
+.team-member {
+  background: white;
+  padding: 20px;
+  border-radius: 10px;
+  width: 220px;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+}
+.menu2{
+  
+  display: none;
+  cursor: pointer;
+
+  
+}
+.first{
+  width: 15px;
+  height: 2px;
+  background-color: white;
+ 
+
+}
+
+@media screen and (max-width: 693px){
+         .team-grid{
+          display: flex;
+          flex-direction: column;
+          align-items: center;
+         }
+         .menu2{
+          display: flex;
+         }
+          .menu{
+                 display: none;
+          }
+          .menu2{
+            display: flex;
+            flex-direction: column;
+
+              gap: 5px;
+              
+          }
+}
+     
+          
+
+
+

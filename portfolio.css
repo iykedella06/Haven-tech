@@ -1,0 +1,188 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+html, body {
+  width: 100%;
+  min-height: 100%;
+  overflow-x: hidden; 
+}
+.menu a{ 
+    text-decoration: none;
+    color: white;
+}
+header{
+    position: fixed;
+    top: 0;
+     left: 0;
+    right: 0;
+     z-index: 1000;
+     background: #03132e;
+     color: white;
+     display: flex;
+     justify-content: space-between;
+     padding: 30px;
+}
+
+.name{
+    font-size: 30px;
+    margin-top: -10px;
+} 
+.name span{
+    color: rgb(32, 32, 157);
+}
+.menu{
+    display: flex;
+    gap: 20px;
+}
+
+.menu a:hover{
+    cursor: pointer;
+    color: blue;
+}
+.services-hero {
+  background: linear-gradient(rgba(10,31,68,0.85), rgba(10,31,68,0.85));
+  color: white;
+  text-align: center;
+  padding: 100px 20px;
+  margin-top: 80px;
+  height: 70vh;
+  width: 100vw;
+   max-width:100% ;
+   min-width: 100%;
+}
+
+.services-hero h1 {
+  font-family: 'Poppins', sans-serif;
+  font-size:40px;
+  margin-bottom: 10px;
+  padding-top: 80px;
+  text-shadow: 0 0 8px #00f;
+  opacity: 0;
+  animation: fadeIn 2s ease-in forwards;
+}
+.portfolio-hero {
+  background: linear-gradient(rgba(10,31,68,0.85), rgba(10,31,68,0.85)),
+              url('./background-no.jpg') no-repeat center center/cover;
+  color: white;
+  text-align: center;
+  padding: 100px 20px;
+  margin-top: 80px;
+  height: 70vh;
+  text-transform: uppercase;
+}
+
+.portfolio-hero h1 {
+  font-family: 'Poppins', sans-serif;
+  font-size: 40px;
+  margin-bottom: 10px;
+  padding-top: 50px;
+
+}
+
+.portfolio-hero p {
+  font-family: 'Lato', sans-serif;
+  font-size: 1.2rem;
+}
+
+
+.portfolio {
+  display: grid;
+  grid-template-columns: repeat(2 ,1fr);
+ 
+
+  gap: 30px;
+  padding: 60px 20px;
+  background: #f9f9f9;
+}
+
+.case-study {
+  background: white;
+  border-radius: 10px;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+  padding: 30px;
+  text-align: center;
+   height: 300px;
+     justify-content: center;
+  align-items: center;
+    width: 100%;
+  border-radius: 8px;
+}
+
+
+.case-study h2 {
+  font-family: 'Poppins', sans-serif;
+  font-size: 1.3rem;
+  margin-bottom: 10px;
+  padding-top: 90px;
+}
+
+.case-study p {
+  font-family: 'Lato', sans-serif;
+  font-size: 1rem;
+  color: #333;
+}
+
+
+
+.testimonials {
+  text-align: center;
+ ;
+  background: #fff;
+}
+
+.testimonials h2 {
+  font-family: 'Poppins', sans-serif;
+  margin-bottom: 30px;
+  background-color: rgb(47, 47, 124);
+  margin-left: 20px;
+  margin-right: 20px;
+}
+
+.testimonial-box {
+  max-width: 600px;
+  margin: 20px auto;
+  padding: 20px;
+ 
+ 
+  font-style: italic;
+}
+
+.testimonial-box h4 {
+  margin-top: 10px;
+  font-weight: normal;
+  font-style: normal;
+}
+.menu2{
+  
+  display: none;
+  cursor: pointer;
+
+  
+}
+.first{
+  width: 15px;
+  height: 2px;
+  background-color: white;
+ 
+
+}
+@media screen and (max-width: 693px){
+     .menu{
+                 display: none;
+          }
+          .menu2{
+            display: flex;
+            flex-direction: column;
+
+              gap: 5px;
+              
+          }
+          .portfolio{
+            display: grid;
+            grid-template-columns: repeat(1 ,1fr);
+          }
+}
+
